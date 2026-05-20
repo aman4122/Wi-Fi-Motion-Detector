@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "D:/Desktop/Codes/C_codes/testing/Wi-Fi-Motion-Detector-ESP32-main/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}
